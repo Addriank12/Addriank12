@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,100:302b63&height=140&section=header&text=Oscar%20Adrian%20Campoverde&fontSize=32&fontColor=ffffff&fontAlignY=55&desc=Full%20Stack%20Developer%20·%20Computer%20Science%20Student&descSize=14&descAlignY=75&descColor=aaaacc" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,100:302b63&height=140&section=header&text=Oscar%20Adrian%20Campoverde&fontSize=32&fontColor=ffffff&fontAlignY=55&desc=Full%20Stack%20Developer%20·%20Computer%20Science%20Engineer&descSize=14&descAlignY=75&descColor=aaaacc" />
 
 <br/>
 
@@ -20,9 +20,21 @@
 
 ### About
 
-Full stack developer with hands-on experience across web, mobile, and desktop projects. Focused on modern architectures, clean code, and solid development practices. Interested in artificial intelligence, data analysis, automation, and information security.
+Computer Science engineer, full stack developer and co-founder of [KitieBow](https://kitiebow.dev). I build products end to end: requirements, architecture, development, deployment and maintenance. Interested in artificial intelligence, automation and information security.
 
 Project management with **Plane** for agile workflows.
+
+---
+
+### Featured work
+
+**Meridian** · Business management and e-invoicing system for Ecuador, built solo since 2021. Used in production by 11 companies. .NET API, TypeScript frontend, automated tests and CI/CD.
+
+**KitieStore** · White-label e-commerce platform. One React core shipped as a Docker image, with each store defined by configuration.
+
+**HUGO** (thesis) · Computer vision system that detects and tracks objects in real time to control a robotic head. YOLO, ByteTrack, ROS, Docker and ESP32.
+
+**FarraPay** · .NET MAUI mobile app to buy event tickets, order inside the event and split the bill in real time.
 
 ---
 
